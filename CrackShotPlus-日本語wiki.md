@@ -65,57 +65,56 @@ Resource pack is free and its included inside CrackShotPlus.jar. If you want the
 
 # 権限/Permissions
 - 全ての権限
-
- - csp.reload
-csp.use.all
-csp.attachment.all
-csp.ammo.all
-csp.visualreload.all
-csp.trail.all
-csp.skin.all
-csp.see.killfeed
-csp.heldparticle.all
-csp.itemless.all
-List of permissions granted by default
-
-csp.use.all
-csp.attachment.all
-csp.ammo.all
-csp.visualreload.all
-csp.trail.all
-csp.skin.all
-csp.see.killfeed
-csp.heldparticle.all
-Because those permissions are granted by default you must negate them incase you want to specify which weapons your players can use.
-Negating permissions is easy, simply add that same permission, but with dash. Ex. -csp.use.all
-In this example player wouldn't be able to use any other skin expect Blue and Red because -csp.skin.all permission is added to negate default granted permission csp.skin.all.
-
+	- csp.reload
+	- csp.use.all
+	- csp.attachment.all
+	- csp.ammo.all
+	- csp.visualreload.all
+	- csp.trail.all
+	- csp.skin.all
+	- csp.see.killfeed
+	- csp.heldparticle.all
+	- csp.itemless.all
+- デフォルトで付与される権限
+	- csp.use.all
+	- csp.attachment.all
+	- csp.ammo.all
+	- csp.visualreload.all
+	- csp.trail.all
+	- csp.skin.all
+	- csp.see.killfeed
+	- csp.heldparticle.all
+		- これらの権限はデフォルトで与えられているため、プレイヤーがどの武器を使えるか指定したい場合は無効化しなければなりません。
+		- 権限の否定は簡単です。同じ権限をダッシュで追加するだけです。例:-csp.use.all
+- この例では、プレイヤーは他のスキンを使えません。ただし、デフォルトで付与された権限を無効にするために許可が追加されているためです。BlueRed-csp.skin.allcsp.skin.all
+```
 permissions:
-- -csp.skin.all
-- csp.skin.Blue
-- csp.skin.Red 
-csp.reload
+ * csp.skin.all
+ * csp.skin.Blue
+ * csp.skin.Red 
+```
+- csp.reload
 Reloading CrackShotPlus, getting notification from updates, reloading plugin (admin commands)... etc.
-csp.use.(weaponName/all)
+- csp.use.(weaponName/all)
 Being able to use weapon's features.
-csp.attachment.(attachmentName/all)
+- csp.attachment.(attachmentName/all)
 Being able to add attachments for weapon.
-csp.ammo.(weaponName/all)
+- csp.ammo.(weaponName/all)
 Being able to remove ammo for weapon.
-csp.visualreload.(visualReloadName/all)
+- csp.visualreload.(visualReloadName/all)
 Being able to change visual reload and use current one.
 Note: If player doesn't have permissions for visual reload he will have Default_Visual_Reload visual reload.
-csp.trail.(trailName/all)
+- csp.trail.(trailName/all)
 Being able to change trail and use current one.
 Note: If player doesn't have permissions for trail he will have Default_Trail trail.
-csp.skin.(skinName/all)
+- csp.skin.(skinName/all)
 Being able to change skin and use current one.
 Note: If player doesn't have permissions for skin he will have Default_Skin skin.
-csp.see.killfeed
+- csp.see.killfeed
 Being able to see killfeed.
-csp.heldparticle.all
+- csp.heldparticle.all
 Being able to use held particles
-csp.itemless.all
+- csp.itemless.all
 Being able to detach, remove ammo and repair weapon using command
 CrackShotPlus API
 CSPapi class
